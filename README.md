@@ -7,10 +7,18 @@
 
 | ファイル | 内容 | Google Colab |
 | :--- | :--- | :--- |
-| [01_three_sphere_swimmer.ipynb](./01_three_sphere_swimmer.ipynb) | **3点スイマー（Najafi–Golestanian モデル）**<br>・4段階ストローク（図3.11(a)）／サイン波の切り替え<br>・レイノルズ数 `Re` の調整（`Re=0` 理論式 (3.35) との比較・`Re>0` での破れ）<br>・周囲の流速場（流線）可視化・アニメーション | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Schwarzchild-07/microswimmer-lab/blob/main/01_three_sphere_swimmer.ipynb) |
+| [01_three_sphere_swimmer.ipynb](./01_three_sphere_swimmer.ipynb) | **3点スイマー（Najafi–Golestanian モデル）× 2次元 Navier–Stokes 流体**<br>・任意のレイノルズ数 `Re` の2次元非圧縮流体中で実際に泳ぐ連成シミュレーション<br>・4段階ストローク（図3.11(a)）／サイン波の切り替え ＆ スライダー操作<br>・複数 `Re` の一括比較（ストークス近似の破れ・片腕往復運動＝ホタテ貝モードの検証）<br>・周囲の渦度・流速ベクトル場の可視化とアニメーション | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Schwarzchild-07/microswimmer-lab/blob/main/01_three_sphere_swimmer.ipynb) |
 | `02_purcell_and_scallop.ipynb` | **パーセルスイマー＆ホタテ貝モデル**（準備中）<br>・3リンクモデル（図3.10）と片関節固定ホタテ貝モデル | 準備中 |
 
-## 使い方（共同作業のコツ）
-1. 上の **Open in Colab** ボタンから開いて、上から順に `Shift + Enter` で実行してください。
-2. 自分が実験して残したい変更は、Colab メニューの **「ファイル」→「ドライブにコピーを保存」** または GitHub へ保存してください。
-3. 元のノートブックを更新したい場合は、GitHub 側のファイルを更新すれば、次に「Open in Colab」を開いたときに最新版が読み込まれます。
+## 自動保存を有効にする使い方（共同作業のコツ）
+
+Google Colab で GitHub の URL（上の Open in Colab リンク）を直接開いた状態は「閲覧用のプレビュー」であり、**Colab には GitHub へ自動で直接保存する機能がありません**（そのため上部に「変更内容を保持するにはGitHubに保存してください」と表示されます）。
+
+変更が消えないように自動保存を効かせるには、次の方法を使ってください：
+
+1. **Google ドライブから開く（最初から自動保存が効きます）**  
+   - ご自身の Google ドライブ内の `マイドライブ > Colab Notebooks > microswimmer-lab` に同期されたノートブックを開くと、数秒おきに自動で保存されます。
+2. **ペアの人が Open in Colab から開いた場合（初回に1回だけ保存操作）**  
+   - Open in Colab で開いた直後に、メニューの **「ファイル」→「ドライブにコピーを保存」** を1回クリックしてください。以後はその人専用の Google ドライブ上で自動保存が有効になります。
+3. **GitHub 側の共有版を更新したいとき**  
+   - 実験の区切りで共有用テンプレートも更新したい場合は、Colab の **「ファイル」→「GitHub にコピーを保存」**（またはローカルからの `git push`）で反映できます。
